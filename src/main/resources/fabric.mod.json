@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "gpo",
+	"version": "${version}",
+	"name": "Gear Progression Overhaul",
+	"description": "Mod by alksndr that adds plenty of new armorsets and improved progression to the game.",
+	"authors": [
+		"alksndr"
+	],
+	"contact": {
+		"homepage": "https://alksndr.net",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/gpo/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.alksndr.gpo.GearProgressionOverhaul"
+		],
+		"fabric-datagen": [
+			"net.alksndr.gpo.GearProgressionOverhaulDataGenerator"
+		],
+		"client": [
+			"net.alksndr.gpo.GearProgressionOverhaulClient"
+		]
+	},
+	"mixins": [
+		"gpo.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
